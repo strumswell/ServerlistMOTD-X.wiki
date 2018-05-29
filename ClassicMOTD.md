@@ -1,5 +1,3 @@
-# ClassicMOTD
-
 This is your basic MOTD that you are probably going to use most of the time. 
 
 ![classic](http://i.imgur.com/99lwhO2.png)
